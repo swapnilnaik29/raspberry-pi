@@ -18,7 +18,7 @@ class DisplayConfig:
     width: int = int(os.getenv("LUMOS_DISPLAY_WIDTH", "480"))
     height: int = int(os.getenv("LUMOS_DISPLAY_HEIGHT", "320"))
     scale: float = float(os.getenv("LUMOS_DISPLAY_SCALE", "1.0"))
-    orientation: int = int(os.getenv("LUMOS_DISPLAY_ROTATION", "180"))  # 0 | 90 | 180 | 270
+    orientation: int = int(os.getenv("LUMOS_DISPLAY_ROTATION", "0"))  # 0 | 90 | 180 | 270
     fullscreen: bool = os.getenv("LUMOS_DISPLAY_FULLSCREEN", "true").lower() == "true"
     target_fps: int = int(os.getenv("LUMOS_DISPLAY_FPS", "30"))
     heartbeat_interval_seconds: float = float(os.getenv("LUMOS_HEARTBEAT_INTERVAL", "5.0"))
